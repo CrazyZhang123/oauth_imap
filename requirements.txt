@@ -1,0 +1,7 @@
+curl-cffi>=0.14.0
+httpx>=0.28.1
+cbor2>=5.4.0
+jwcrypto>=1.5.0
+filelock>=3.8.0
+psutil>=5.9.0
+socksio>=1.0.0
